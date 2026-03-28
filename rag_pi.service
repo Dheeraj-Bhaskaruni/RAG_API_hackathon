@@ -1,0 +1,19 @@
+[Unit]
+Description=RAG Pi - Document Q&A Server
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/rag_app_pi
+Environment=PATH=/home/pi/rag_app_pi/venv/bin:/usr/bin:/bin
+ExecStart=/home/pi/rag_app_pi/venv/bin/python -m rag_pi.server --data-dir /home/pi/rag_data
+Restart=on-failure
+RestartSec=10
+
+# Resource limits for Pi 5 (8GB)
+MemoryMax=6G
+CPUQuota=300%
+
+[Install]
+WantedBy=multi-user.target
