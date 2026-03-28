@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+rag_data/
+*.egg-info/
+dist/
+build/
+.eggs/
+.claude/
+hailo-rpi5-examples/
+test_rag_data*/
