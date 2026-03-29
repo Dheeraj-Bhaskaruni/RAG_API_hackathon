@@ -1,0 +1,14 @@
+Component,Mac (Apple Silicon),Raspberry Pi 5
+LLM,Qwen3-4B (Q4_K_M),Qwen2.5-1.5B (Instruct)
+LLM Accelerator,Metal GPU (M1 Pro),Hailo-10H NPU (40 TOPS)
+LLM Speed,~15 tok/s,~6.7 tok/s
+Embeddings,Arctic Embed M v1.5,Arctic Embed M v1.5
+Embed Device,MPS (Apple Silicon),CPU (ARM Cortex-A76)
+Vector DB,LanceDB (768d),LanceDB (768d)
+Router,Heuristic (instant),Heuristic (instant)
+API Framework,FastAPI + Gradio,FastAPI + Gradio
+Port,7860,7860
+Total RAM Used,~3.5 GB,~3 GB
+OS,macOS,Ubuntu 24.04
+Startup,Manual,systemd auto-start
+Storage,Session-only,Session-only
